@@ -1,0 +1,20 @@
+{
+  "name": "quod-certamine",
+  "version": "1.0.0",
+  "description": "Quod Certamine website",
+  "main": "js/slider.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "website",
+    "jquery",
+    "slider"
+  ],
+  "author": "Nick Engmann",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
