@@ -1,0 +1,15 @@
+{
+  "name": "quod-certamine",
+  "version": "1.0.0",
+  "description": "Quod Certamine - A group of intelligent, persistent, and tactful engineers",
+  "main": "js/slider.js",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [],
+  "author": "Nick Engmann",
+  "license": "MIT",
+  "dependencies": {
+    "jquery": "^3.7.1"
+  }
+}
