@@ -1,0 +1,16 @@
+{
+  "name": "quod-certamine",
+  "version": "1.0.0",
+  "description": "Quod Certamine is a group of intelligent, persistent, and tactful engineers.",
+  "main": "js/slider.js",
+  "scripts": {
+    "test": "jest --forceExit",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [],
+  "author": "Nick Engmann",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
