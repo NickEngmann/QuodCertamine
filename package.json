@@ -1,0 +1,15 @@
+{
+  "name": "quodcertamine",
+  "version": "1.0.0",
+  "description": "Personal website and blog",
+  "main": "assets/js/main.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["website", "blog"],
+  "author": "Nick Engmann",
+  "license": "MIT",
+  "devDependencies": {
+    "jsdom": "^22.0.0"
+  }
+}
