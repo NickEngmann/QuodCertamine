@@ -1,0 +1,20 @@
+{
+  "name": "quod-certamine",
+  "version": "1.0.0",
+  "description": "Quod Certamine - The Struggle",
+  "main": "js/slider.js",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0",
+    "lint": "echo \"No linting configured\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NickEngmann/QuodCertamine.git"
+  },
+  "author": "Nick Engmann",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/NickEngmann/QuodCertamine/issues"
+  },
+  "homepage": "https://github.com/NickEngmann/QuodCertamine#readme"
+}
