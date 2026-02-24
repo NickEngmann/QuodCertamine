@@ -77,11 +77,14 @@ $(function() {
         //	show images
         slider.find( '.slide' ).width( _width * 0.15 );
 
-        //	enlarge first slide
+        //	enlarge active slide
         slider.find( '.slide.active' ).width( _width * 0.7 );
 
         //	update item width config
         slider.trigger( 'configuration', ['items.width', _width * 0.15] );
-    });
+        
+        // trigger a scroll reset to ensure proper alignment
+        slider.trigger( 'scroll', 0 );
+    }).trigger('resize');
 
 });

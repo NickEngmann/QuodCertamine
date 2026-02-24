@@ -1,0 +1,12 @@
+{
+  "name": "quod-certamine",
+  "version": "1.0.0",
+  "description": "Quod Certamine - A static website",
+  "main": "js/slider.js",
+  "scripts": {
+    "test": "echo 'No automated tests configured yet' && exit 0"
+  },
+  "keywords": [],
+  "author": "Nick Engmann",
+  "license": "MIT"
+}
